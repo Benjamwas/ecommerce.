@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { HomeIcon, MapPinIcon, PlusIcon, Trash2Icon } from 'lucide-react';
 import { GlassCard } from '../../components/ui/Glass';
 import { MagneticButton } from '../../components/ui/Button';

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { MinusIcon, PlusIcon, ShoppingBagIcon, TagIcon, Trash2Icon } from 'lucide-react';
@@ -124,7 +124,7 @@ export function CartDrawer() {
             className="flex gap-2"
             onSubmit={(e) => {
               e.preventDefault();
-              if (applyCoupon(code)) setCode('');
+              applyCoupon(code).then((ok) => { if (ok) setCode(''); });
             }}>
             
                 <label htmlFor="cart-coupon" className="sr-only">

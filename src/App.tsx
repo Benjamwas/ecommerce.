@@ -1,7 +1,9 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { StoreProvider } from './contexts/StoreContext';
+import { AuthProvider } from './lib/auth';
+import { AdminGuard } from './components/admin/AdminGuard';
 import { AmbientBackground } from './components/ui/Ambient';
 import { Cursor } from './components/ui/Cursor';
 import { Toaster } from './components/ui/Feedback';
@@ -93,7 +95,7 @@ function AnimatedRoutes() {
             <Route path="*" element={<NotFound />} />
           </Route>
 
-          <Route path="/admin" element={<AdminLayout />}>
+          <Route path="/admin" element={<AdminGuard><AdminLayout /></AdminGuard>}>
             <Route index element={<AdminDashboard />} />
             <Route path="products" element={<AdminProducts />} />
             <Route path="products/new" element={<AdminProductEditor />} />
@@ -112,7 +114,6 @@ function AnimatedRoutes() {
         </Routes>
       </motion.div>
     </AnimatePresence>);
-
 }
 
 export function App() {
@@ -125,14 +126,15 @@ export function App() {
 
   return (
     <StoreProvider>
-      <BrowserRouter>
-        <AmbientBackground />
-        <Cursor />
-        <BootSplash show={booting} />
-        <ScrollToTop />
-        <AnimatedRoutes />
-        <Toaster />
-      </BrowserRouter>
+      <AuthProvider>
+        <BrowserRouter>
+          <AmbientBackground />
+          <Cursor />
+          <BootSplash show={booting} />
+          <ScrollToTop />
+          <AnimatedRoutes />
+          <Toaster />
+        </BrowserRouter>
+      </AuthProvider>
     </StoreProvider>);
-
 }

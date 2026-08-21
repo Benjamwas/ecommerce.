@@ -1,4 +1,3 @@
-import React from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 
 /** Premium first-paint loading animation. */
@@ -23,7 +22,7 @@ export function BootSplash({ show }: {show: boolean;}) {
             transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }} />
           
             <span className="relative flex h-20 w-20 items-center justify-center rounded-[26px] bg-ink text-white shadow-lift">
-              <span className="font-display text-3xl font-semibold tracking-[-0.04em]">A</span>
+              <span className="font-display text-3xl font-semibold tracking-[-0.04em]">D</span>
             </span>
           </motion.div>
           <motion.p
@@ -32,7 +31,7 @@ export function BootSplash({ show }: {show: boolean;}) {
           transition={{ delay: 0.35, duration: 0.6 }}
           className="mt-7 font-display text-sm font-medium tracking-[0.24em] text-ink-muted">
           
-            AUREA
+            DELEASH
           </motion.p>
           <div className="mt-5 h-[3px] w-40 overflow-hidden rounded-full bg-black/10">
             <motion.div

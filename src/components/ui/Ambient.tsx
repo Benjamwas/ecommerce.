@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { cn } from '../../utils/format';
 
 /** Blurred gradient lighting + animated blobs, Apple-keynote style. */

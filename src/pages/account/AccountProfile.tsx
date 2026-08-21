@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRightIcon, GiftIcon, PackageIcon, SparklesIcon } from 'lucide-react';
 import { GlassCard } from '../../components/ui/Glass';
@@ -35,7 +35,7 @@ export function AccountProfile() {
 
       <GlassCard className="p-6">
         <div className="flex items-center justify-between">
-          <h2 className="font-display text-base font-semibold tracking-[-0.02em] text-ink">Aurea Circle progress</h2>
+          <h2 className="font-display text-base font-semibold tracking-[-0.02em] text-ink">Delish Circle progress</h2>
           <Badge tone="purple">{me.tier}</Badge>
         </div>
         <p className="mt-2 text-sm text-ink-muted">Spend KSh 87,600 more this year to unlock Diamond: free express delivery on everything.</p>

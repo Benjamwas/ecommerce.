@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { InstagramIcon, SendIcon, TwitterIcon, YoutubeIcon } from 'lucide-react';
 import { useStore } from '../../contexts/StoreContext';
@@ -27,7 +27,7 @@ const columns = [
 {
   title: 'Company',
   links: [
-  { label: 'About Aurea', to: '/about' },
+  { label: 'About Delish', to: '/about' },
   { label: 'Contact', to: '/contact' },
   { label: 'Support', to: '/account/support' },
   { label: 'Admin', to: '/admin' }]
@@ -46,9 +46,9 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2.5">
               <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-ink text-white">
-                <span className="font-display text-[15px] font-semibold">A</span>
+                <span className="font-display text-[15px] font-semibold">D</span>
               </span>
-              <span className="font-display text-[17px] font-semibold tracking-[-0.03em] text-ink">Aurea</span>
+              <span className="font-display text-[17px] font-semibold tracking-[-0.03em] text-ink">Deleash</span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-muted">
               Considered technology, apparel and home goods. Delivered across Kenya in 24 hours, paid for however suits you —
@@ -115,7 +115,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-4 border-t border-white/60 pt-6 text-xs text-ink-faint sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Aurea Commerce Ltd. Nairobi, Kenya.</p>
+          <p>© 2026 Delish Commerce Ltd. Nairobi, Kenya.</p>
           <div className="flex flex-wrap gap-4">
             <a href="#" className="transition hover:text-ink">
               Privacy

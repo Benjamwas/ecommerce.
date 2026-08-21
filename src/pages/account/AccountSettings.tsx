@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { GlassCard } from '../../components/ui/Glass';
 import { Field, Select, Switch } from '../../components/ui/Field';
 import { MagneticButton } from '../../components/ui/Button';
@@ -83,7 +83,7 @@ export function AccountSettings() {
         open={closing}
         onClose={() => setClosing(false)}
         onConfirm={() => toast({ title: 'Request received', description: 'Support will confirm within 24 hours', variant: 'info' })}
-        title="Close your Aurea account?"
+        title="Close your Delish account?"
         message="Open orders are cancelled and loyalty points are forfeited. We keep invoices for 7 years as required by law."
         confirmLabel="Yes, close it"
         destructive />

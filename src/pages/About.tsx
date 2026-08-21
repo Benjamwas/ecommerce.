@@ -1,4 +1,3 @@
-import React from 'react';
 import { LeafIcon, PackageCheckIcon, SmartphoneIcon, UsersIcon } from 'lucide-react';
 import { GlassCard, SectionHeading } from '../components/ui/Glass';
 import { Reveal, Stagger, StaggerItem } from '../components/ui/Reveal';
@@ -34,7 +33,7 @@ export function About() {
                 We started because good things were too hard to buy here.
               </h1>
               <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-ink-muted">
-                Aurea began as a single shelf of audio gear in Kilimani. Five years on we ship 2,500 orders a week from three
+                Delish began as a single shelf of audio gear in Kilimani. Five years on we ship 2,500 orders a week from three
                 warehouses, and we still test every product ourselves before it goes live.
               </p>
               <div className="mt-8 grid max-w-md grid-cols-3 gap-4">

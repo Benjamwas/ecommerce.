@@ -1,4 +1,3 @@
-import React from 'react';
 import { HeartIcon } from 'lucide-react';
 import { useStore } from '../../contexts/StoreContext';
 import { getProductById } from '../../data/products';

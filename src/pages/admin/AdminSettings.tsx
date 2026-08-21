@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { ShieldCheckIcon, SmartphoneIcon } from 'lucide-react';
 import { AdminHeader } from '../../components/admin/AdminUI';
 import { GlassCard } from '../../components/ui/Glass';
@@ -18,14 +18,14 @@ export function AdminSettings() {
   const { toast } = useStore();
   const [tab, setTab] = useState('store');
   const [store, setStore] = useState({
-    name: 'Aurea',
-    email: 'hello@aurea.co.ke',
+    name: 'Delish',
+    email: 'hello@delish.co.ke',
     phone: '+254 20 765 4321',
     address: 'Riverside Drive 14, Nairobi 00100, Kenya',
     kra: 'P051XXXXXXA',
     about: 'Considered technology, apparel and home goods, delivered across Kenya in 24 hours.'
   });
-  const [mpesa, setMpesa] = useState({ shortcode: '174379', paybill: '400200', account: 'AUREA', key: '••••••••••••3f21', env: 'production' });
+  const [mpesa, setMpesa] = useState({ shortcode: '174379', paybill: '400200', account: 'DELISH', key: '••••••••••••3f21', env: 'production' });
   const [tax, setTax] = useState({ vat: '16', inclusive: true });
   const [theme, setTheme] = useState({ accent: 'electric', radius: 'large', glass: true });
 
@@ -111,7 +111,7 @@ export function AdminSettings() {
               { label: 'Sandbox', value: 'sandbox' }]
               } />
             
-              <Field label="Callback URL" value="https://api.aurea.co.ke/mpesa/callback" onChange={() => undefined} />
+              <Field label="Callback URL" value="https://api.delish.co.ke/mpesa/callback" onChange={() => undefined} />
             </div>
             <div className="mt-5 flex flex-wrap gap-2">
               <MagneticButton size="sm" onClick={() => toast({ title: 'M-Pesa settings saved', variant: 'success' })}>

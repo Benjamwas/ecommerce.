@@ -4,7 +4,7 @@ import { cn } from '../../utils/format';
 
 type RevealKind = 'fade-up' | 'scale' | 'blur' | 'fade';
 
-const kinds: Record<RevealKind, {hidden: Record<string, unknown>;shown: Record<string, unknown>;}> = {
+const kinds: Record<RevealKind, {hidden: Record<string, string | number>;shown: Record<string, string | number>;}> = {
   'fade-up': { hidden: { opacity: 0, y: 26 }, shown: { opacity: 1, y: 0 } },
   scale: { hidden: { opacity: 0, scale: 0.94 }, shown: { opacity: 1, scale: 1 } },
   blur: { hidden: { opacity: 0, filter: 'blur(14px)' }, shown: { opacity: 1, filter: 'blur(0px)' } },

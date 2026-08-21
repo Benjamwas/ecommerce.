@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { MessageCircleIcon, PhoneIcon, SendIcon } from 'lucide-react';
 import { GlassCard } from '../../components/ui/Glass';
 import { MagneticButton } from '../../components/ui/Button';

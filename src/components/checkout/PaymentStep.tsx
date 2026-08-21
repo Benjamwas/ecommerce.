@@ -104,7 +104,7 @@ export function PaymentStep({
                 <dl className="grid gap-3 sm:grid-cols-2">
                   {[
               ['Bank', 'Equity Bank Kenya'],
-              ['Account name', 'Aurea Commerce Ltd'],
+              ['Account name', 'Delish Commerce Ltd'],
               ['Account number', '0170 2745 8891'],
               ['Branch / Swift', 'Westlands · EQBLKENA']].
               map(([k, v]) =>

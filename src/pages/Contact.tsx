@@ -49,7 +49,7 @@ export function Contact() {
             {[
             { icon: <MessageCircleIcon className="h-5 w-5 text-emerald2" />, title: 'WhatsApp', body: '+254 700 100 200', note: 'Fastest — avg reply 4 min' },
             { icon: <PhoneIcon className="h-5 w-5 text-electric" />, title: 'Call us', body: '+254 20 765 4321', note: 'Mon–Sun, 7am–10pm' },
-            { icon: <MailIcon className="h-5 w-5 text-grape" />, title: 'Email', body: 'hello@aurea.co.ke', note: 'Replies within 6 hours' },
+            { icon: <MailIcon className="h-5 w-5 text-grape" />, title: 'Email', body: 'hello@delish.co.ke', note: 'Replies within 6 hours' },
             { icon: <MapPinIcon className="h-5 w-5 text-aqua" />, title: 'Showroom', body: 'Riverside Drive 14, Nairobi', note: 'Open Sat 10am–4pm' }].
             map((c) =>
             <GlassCard key={c.title} hover className="flex items-start gap-4 p-5">

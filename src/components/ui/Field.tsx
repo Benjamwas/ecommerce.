@@ -46,7 +46,7 @@ export function Field({
           htmlFor={id}
           className={cn(
             'pointer-events-none absolute left-4 origin-left text-ink-muted transition-all duration-200',
-            icon && 'left-11',
+            !!icon && 'left-11',
             lifted ? 'top-1.5 text-[11px] font-semibold uppercase tracking-[0.1em]' : 'top-1/2 -translate-y-1/2 text-sm'
           )}>
           
@@ -67,7 +67,7 @@ export function Field({
           onChange={(e) => onChange(e.target.value)}
           className={cn(
             'h-14 w-full bg-transparent px-4 pt-5 pb-1.5 text-[15px] text-ink outline-none placeholder:text-ink-faint',
-            icon && 'pl-11'
+            !!icon && 'pl-11'
           )} />
         
       </div>

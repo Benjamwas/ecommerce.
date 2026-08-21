@@ -1,4 +1,3 @@
-import React from 'react';
 import { DownloadIcon, FileTextIcon, ShieldCheckIcon } from 'lucide-react';
 import { GlassCard } from '../../components/ui/Glass';
 import { MagneticButton } from '../../components/ui/Button';
@@ -10,7 +9,7 @@ const files = [
 { id: 'f2', name: 'Invoice · ORD-48119', kind: 'PDF', size: '78 KB', date: '3 Aug 2026', tone: 'blue' as const },
 { id: 'f3', name: 'Warranty · Aurora Pro Titanium', kind: 'PDF', size: '340 KB', date: '3 Aug 2026', tone: 'emerald' as const },
 { id: 'f4', name: 'Halo Studio user manual', kind: 'PDF', size: '1.2 MB', date: '30 Jul 2026', tone: 'neutral' as const },
-{ id: 'f5', name: 'Aurea Circle statement · July', kind: 'CSV', size: '14 KB', date: '1 Aug 2026', tone: 'purple' as const }];
+{ id: 'f5', name: 'Delish Circle statement · July', kind: 'CSV', size: '14 KB', date: '1 Aug 2026', tone: 'purple' as const }];
 
 
 export function AccountDownloads() {
@@ -23,7 +22,7 @@ export function AccountDownloads() {
           <h2 className="font-display text-base font-semibold tracking-[-0.02em] text-ink">Downloads</h2>
           <p className="mt-0.5 text-sm text-ink-muted">Invoices, warranties and manuals for everything you own</p>
         </div>
-        <MagneticButton variant="glass" size="sm" onClick={() => toast({ title: 'Archive prepared', description: 'aurea-documents.zip', variant: 'success' })}>
+        <MagneticButton variant="glass" size="sm" onClick={() => toast({ title: 'Archive prepared', description: 'delish-documents.zip', variant: 'success' })}>
           Download all
         </MagneticButton>
       </GlassCard>

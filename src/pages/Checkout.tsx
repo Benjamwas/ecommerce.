@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
@@ -31,7 +31,7 @@ const steps = ['Shipping', 'Delivery', 'Payment', 'Confirmation'];
 
 const savedAddresses = [
 { id: 'a1', label: 'Home', line: 'Riverside Drive 14, Apt 7B, Nairobi 00100', phone: '+254 712 004 118', primary: true },
-{ id: 'a2', label: 'Office', line: 'Aurea HQ, Westlands Square, Nairobi 00606', phone: '+254 733 881 220', primary: false }];
+{ id: 'a2', label: 'Office', line: 'Delish HQ, Westlands Square, Nairobi 00606', phone: '+254 733 881 220', primary: false }];
 
 
 export function Checkout() {
@@ -209,7 +209,7 @@ export function Checkout() {
                   selected={shippingMethod === 'pickup'}
                   onSelect={() => setShippingMethod('pickup')}
                   title="Store pickup · Free"
-                  description="Collect at Riverside Drive 14 or any Aurea partner point, 9am–6pm."
+                  description="Collect at Riverside Drive 14 or any Delish partner point, 9am–6pm."
                   icon={<StoreIcon className="h-5 w-5 text-emerald2" />}
                   right={<Badge tone="emerald">Free</Badge>} />
                 

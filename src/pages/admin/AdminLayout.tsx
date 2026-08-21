@@ -24,6 +24,7 @@ import { GlassCard } from '../../components/ui/Glass';
 import { IconButton, MagneticButton } from '../../components/ui/Button';
 import { Badge } from '../../components/ui/Primitives';
 import { cn } from '../../utils/format';
+import { useAuth } from '../../lib/auth';
 import { notifications } from '../../data/commerce';
 
 const groups: {title: string;items: {to: string;label: string;icon: React.ElementType;end?: boolean;badge?: number;}[];}[] = [
@@ -65,14 +66,16 @@ const groups: {title: string;items: {to: string;label: string;icon: React.Elemen
 export function AdminLayout() {
   const [open, setOpen] = useState(false);
   const [panel, setPanel] = useState(false);
+  const { user } = useAuth();
   const unread = notifications.filter((n) => n.unread).length;
+  const initials = (user?.name || 'A').split(' ').map((w: string) => w[0]).join('').toUpperCase().slice(0, 2);
 
   const sidebar =
   <div className="flex h-full flex-col">
       <Link to="/admin" className="flex items-center gap-2.5 px-3 py-1">
         <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-ink font-display text-[15px] font-semibold text-white">A</span>
         <div>
-          <p className="font-display text-[15px] font-semibold tracking-[-0.03em] text-ink">Aurea Admin</p>
+          <p className="font-display text-[15px] font-semibold tracking-[-0.03em] text-ink">Delish Admin</p>
           <p className="text-[10px] uppercase tracking-[0.14em] text-ink-faint">Nairobi store</p>
         </div>
       </Link>
@@ -174,10 +177,10 @@ export function AdminLayout() {
                 <BellIcon className="h-[18px] w-[18px]" />
               </IconButton>
               <span className="ml-1 flex items-center gap-2.5 rounded-2xl border border-white/70 bg-white/60 py-1 pl-1 pr-3">
-                <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-ink text-[11px] font-semibold text-white">JK</span>
+                <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-ink text-[11px] font-semibold text-white">{initials}</span>
                 <span className="hidden text-left sm:block">
-                  <span className="block text-[12px] font-semibold leading-tight text-ink">Joseph Kamau</span>
-                  <span className="block text-[10px] leading-tight text-ink-faint">Store owner</span>
+                  <span className="block text-[12px] font-semibold leading-tight text-ink">{user?.name || 'Admin'}</span>
+                  <span className="block text-[10px] leading-tight text-ink-faint capitalize">{user?.role?.replace('super', 'Super ') || 'Admin'}</span>
                 </span>
               </span>
             </div>

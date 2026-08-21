@@ -1,4 +1,3 @@
-import React from 'react';
 import { NavLink } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { GridIcon, HeartIcon, HomeIcon, SearchIcon, ShoppingBagIcon } from 'lucide-react';

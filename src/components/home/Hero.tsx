@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRightIcon, PlayIcon, ShieldCheckIcon, SmartphoneIcon, TruckIcon } from 'lucide-react';
 import { MagneticButton } from '../ui/Button';
@@ -26,7 +26,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}>
             
             <Badge tone="blue" className="mb-5">
-              <span className="h-1.5 w-1.5 rounded-full bg-electric" /> New season · Aurora Pro has landed
+              <span className="h-1.5 w-1.5 rounded-full bg-electric" /> New season · Deleash Pro has landed
             </Badge>
           </motion.div>
 
@@ -100,7 +100,7 @@ export function Hero() {
             <GlassCard className="relative overflow-hidden rounded-[36px] p-3">
               <img
                 src={productImages.phone}
-                alt="Aurora Pro Titanium smartphone"
+                alt="Deleash Pro Titanium smartphone"
                 className="w-full rounded-[28px] object-cover" />
               
             </GlassCard>
